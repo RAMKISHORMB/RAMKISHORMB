@@ -107,12 +107,4 @@ A project exploring wearable technology and health-monitoring applications.
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/RAMKISHORMB](https://github.com/RAMKISHORMB)">     \<img src="[https://img.shields.io/badge/GitHub-RAMKISHORMB-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-RAMKISHORMB-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/ramkishor-m-b-8832a8348/](https://www.linkedin.com/in/ramkishor-m-b-8832a8348/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:mbramkishor\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
----
-
-\<p align="center">   \*\*⚡ INNOVATE · AUTOMATE · ENGINEER\*\*
-
-*Building intelligent solutions for a smarter world.*
-
-\</p>
+\<p align="center">   \<a href="[https://github.com/RAMKISHORMB](https://github.com/RAMKISHORMB)" target="\_blank">GitHub\</a>   \&nbsp; • \&nbsp;   \<a href="[https://www.linkedin.com/in/ramkishor-m-b-8832a8348/](https://www.linkedin.com/in/ramkishor-m-b-8832a8348/)" target="\_blank">LinkedIn\</a>   \&nbsp; • \&nbsp;   \<a href="mailto\:mbramkishor\@gmail.com">Email\</a>   \&nbsp; • \&nbsp;   \<a href="[https://github.com/RAMKISHORMB?tab=repositories](https://github.com/RAMKISHORMB?tab=repositories)" target="\_blank">Projects\</a> \</p>
